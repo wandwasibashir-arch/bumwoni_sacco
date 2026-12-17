@@ -1,0 +1,36 @@
+
+# Environment configuration
+.env
+.env.*
+
+# Dependencies
+/vendor/
+
+# Logs
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# Temporary files
+*.log
+*.tmp
+*.cache
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.idea/
+.vscode/
+
+# Temporary uploads
+/storage/temp/*
+!/storage/temp/.gitkeep
+
+# Private documents and uploaded files
+/storage/private/
+/storage/uploads/
+
+# Unidentified personal image
+/IMG_20261215_181155_252.jpg

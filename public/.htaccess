@@ -1,0 +1,14 @@
+Options -Indexes
+
+RewriteEngine On
+
+# Prevent direct access to sensitive files and folders.
+RewriteRule ^(\.env|\.git|storage|config|database|app|bootstrap)(/|$) - [F,L,NC]
+
+# Serve existing files and directories directly.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Send all other requests through the front controller.
+RewriteRule ^ index.php [QSA,L]
